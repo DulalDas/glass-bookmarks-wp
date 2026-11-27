@@ -2,9 +2,9 @@
 
 Import Chrome, Firefox, Edge and Safari bookmark files into WordPress, with folders as tags, duplicate removal and a glass front-end list.
 
-![Preview](docs/preview.png)
+![Preview](screenshots/preview.png)
 
-![Preview 2](docs/preview2.png)
+![Preview 2](screenshots/preview2.png)
 
 ## Install
 
